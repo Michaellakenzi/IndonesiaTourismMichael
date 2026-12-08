@@ -7,9 +7,6 @@ Website promosi pariwisata Indonesia berbasis HTML, CSS, dan JavaScript murni.
 - `style.css` — desain responsif, animasi morph, dan layout
 - `script.js` — navigasi mobile, animasi reveal, kalkulasi dan validasi booking demo
 
-## Menjalankan secara lokal
-Cukup buka `index.html` di browser. Untuk pengalaman pengembangan yang lebih nyaman, gunakan ekstensi Live Server di VS Code.
-
 ## Hosting
 **GitHub Pages**
 1. Buat repository baru dan unggah ketiga file.
